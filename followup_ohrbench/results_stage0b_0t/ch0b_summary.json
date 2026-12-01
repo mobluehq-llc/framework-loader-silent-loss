@@ -1,0 +1,203 @@
+{
+ "questions": 8456,
+ "per_loader": {
+  "gt_as_loader": {
+   "files_with_lost_evidence": 0,
+   "n_files": 597,
+   "share_files": 0.0,
+   "cp95_files": [
+    0.0,
+    0.006159976629468832
+   ],
+   "questions_lost": 0,
+   "n_questions": 4360,
+   "share_questions": 0.0,
+   "cp95_questions": [
+    0.0,
+    0.0008457154502245121
+   ]
+  },
+  "pypdf": {
+   "files_with_lost_evidence": 157,
+   "n_files": 597,
+   "share_files": 0.2629815745393635,
+   "cp95_files": [
+    0.22807512124338947,
+    0.3002517901907731
+   ],
+   "questions_lost": 458,
+   "n_questions": 4360,
+   "share_questions": 0.10504587155963303,
+   "cp95_questions": [
+    0.09609687917099285,
+    0.11452776047107982
+   ]
+  },
+  "pypdf2": {
+   "files_with_lost_evidence": 184,
+   "n_files": 597,
+   "share_files": 0.3082077051926298,
+   "cp95_files": [
+    0.27135739590216923,
+    0.34696810333761663
+   ],
+   "questions_lost": 591,
+   "n_questions": 4360,
+   "share_questions": 0.13555045871559632,
+   "cp95_questions": [
+    0.1255216798860187,
+    0.1460701437299987
+   ]
+  },
+  "pdfminer_pages": {
+   "files_with_lost_evidence": 205,
+   "n_files": 597,
+   "share_files": 0.34338358458961477,
+   "cp95_files": [
+    0.30531241197361747,
+    0.3830133071849564
+   ],
+   "questions_lost": 1203,
+   "n_questions": 4360,
+   "share_questions": 0.27591743119266054,
+   "cp95_questions": [
+    0.2626889360030903,
+    0.2894467300601995
+   ]
+  },
+  "pdfminer_high": {
+   "files_with_lost_evidence": 158,
+   "n_files": 597,
+   "share_files": 0.2646566164154104,
+   "cp95_files": [
+    0.22967005493645576,
+    0.3019900938836323
+   ],
+   "questions_lost": 472,
+   "n_questions": 4360,
+   "share_questions": 0.10825688073394496,
+   "cp95_questions": [
+    0.0991843013867999,
+    0.11785791129874018
+   ]
+  },
+  "pdfplumber": {
+   "files_with_lost_evidence": 169,
+   "n_files": 597,
+   "share_files": 0.2830820770519263,
+   "cp95_files": [
+    0.247256649917226,
+    0.32106934997521874
+   ],
+   "questions_lost": 461,
+   "n_questions": 4360,
+   "share_questions": 0.10573394495412844,
+   "cp95_questions": [
+    0.09675824976153868,
+    0.11524158348905483
+   ]
+  },
+  "pypdfium2": {
+   "files_with_lost_evidence": 145,
+   "n_files": 597,
+   "share_files": 0.24288107202680068,
+   "cp95_files": [
+    0.20898846178846198,
+    0.27933992633185545
+   ],
+   "questions_lost": 348,
+   "n_questions": 4360,
+   "share_questions": 0.0798165137614679,
+   "cp95_questions": [
+    0.07194103571773172,
+    0.08826013492415741
+   ]
+  }
+ },
+ "by_source": {
+  "chart": {
+   "n": 545,
+   "gt_as_loader": 0,
+   "pypdf": 307,
+   "pypdf2": 331,
+   "pdfminer_pages": 309,
+   "pdfminer_high": 307,
+   "pdfplumber": 307,
+   "pypdfium2": 304
+  },
+  "formula": {
+   "n": 622,
+   "gt_as_loader": 0,
+   "pypdf": 109,
+   "pypdf2": 134,
+   "pdfminer_pages": 110,
+   "pdfminer_high": 101,
+   "pdfplumber": 126,
+   "pypdfium2": 90
+  },
+  "multi": {
+   "n": 102,
+   "gt_as_loader": 0,
+   "pypdf": 19,
+   "pypdf2": 25,
+   "pdfminer_pages": 15,
+   "pdfminer_high": 13,
+   "pdfplumber": 20,
+   "pypdfium2": 12
+  },
+  "reading_order": {
+   "n": 275,
+   "gt_as_loader": 0,
+   "pypdf": 14,
+   "pypdf2": 14,
+   "pdfminer_pages": 14,
+   "pdfminer_high": 14,
+   "pdfplumber": 21,
+   "pypdfium2": 14
+  },
+  "table": {
+   "n": 1613,
+   "gt_as_loader": 0,
+   "pypdf": 265,
+   "pypdf2": 328,
+   "pdfminer_pages": 343,
+   "pdfminer_high": 278,
+   "pdfplumber": 305,
+   "pypdfium2": 239
+  },
+  "text": {
+   "n": 2747,
+   "gt_as_loader": 0,
+   "pypdf": 193,
+   "pypdf2": 263,
+   "pdfminer_pages": 860,
+   "pdfminer_high": 194,
+   "pdfplumber": 156,
+   "pypdfium2": 109
+  }
+ },
+ "answer_level": {
+  "n": 2928,
+  "gt_as_loader": 0,
+  "pypdf": 158,
+  "pypdf2": 191,
+  "pdfminer_pages": 558,
+  "pdfminer_high": 160,
+  "pdfplumber": 146,
+  "pypdfium2": 112
+ },
+ "questions_scorable": 7467,
+ "questions_primary_text_layer": 4360,
+ "files_primary_text_layer": 597,
+ "files_image_only_excluded": 421,
+ "H0": true,
+ "P1q": true,
+ "verdict": "P1q MET: a question's evidence is lost in >= 5% of text-layer files under one or more default loaders",
+ "qa_sha256": "2446db28741fa9f392067ee7aae7f3b05e0d85c584069a50ddd5b1b5bc783f58",
+ "qa_questions_in_file": 8498,
+ "docs_with_questions": 1117,
+ "docs_unmatched": 10,
+ "docs_run": 1107,
+ "limit": 0,
+ "secs": 652.0408623218536
+}

@@ -1,0 +1,127 @@
+{
+ "n_questions": 400,
+ "n_lost": 150,
+ "n_notlost": 250,
+ "real_calls": 671,
+ "failed_or_empty_calls": 0,
+ "unweighted_class_counts": {
+  "R_retr_rescued": 7,
+  "I": 42,
+  "R_reason": 65,
+  "LNF_miss": 36,
+  "R_retr": 25,
+  "LNF_ret": 40,
+  "SHAM": 2
+ },
+ "weighted_totals": {
+  "dw": 1987.388000000008,
+  "I": 131.88,
+  "SHAM": 6.28,
+  "LNF_ret": 125.60000000000001,
+  "LNF_miss": 113.04,
+  "HF": 0.0,
+  "R_reason": 1079.2600000000011,
+  "R_retr_rescued": 116.228,
+  "R_retr": 415.09999999999974,
+  "Srec": 138.15999999999997,
+  "Orec": 183.97599999999989,
+  "Hcons_L": 12.56,
+  "LW": 376.79999999999893
+ },
+ "D_wrong_lost_unweighted": 120,
+ "D_wrong_all_unweighted": 217,
+ "share_of_D_wrong_weighted": {
+  "I": 0.0663584564262235,
+  "SHAM": 0.0031599264964868334,
+  "LNF_ret": 0.06319852992973667,
+  "LNF_miss": 0.056878676936763004,
+  "HF": 0.0,
+  "R_reason": 0.5430545016876406,
+  "R_retr_rescued": 0.058482792489438155,
+  "R_retr": 0.20886711603370758
+ },
+ "SI": {
+  "point": 0.0663584564262235,
+  "lo95": 0.04147332790436268,
+  "hi95": 0.09650827475686903
+ },
+ "SR_present_in_top5_wrong": {
+  "point": 0.5430545016876406,
+  "lo95": 0.45485518554067245,
+  "hi95": 0.6312189976458903
+ },
+ "SQ_present_not_retrieved": {
+  "point": 0.2673499085231457
+ },
+ "SI_minus_SR": {
+  "point": -0.47669604526141707,
+  "lo95": -0.5718401454358197,
+  "hi95": -0.38223504161887784
+ },
+ "H_recovered_share_lost_wrong": {
+  "point": 0.03333333333333343,
+  "lo95": 0.007874015748031496,
+  "hi95": 0.06593406593406594
+ },
+ "S_rec_over_D_wrong": 0.06951838292271031,
+ "O_rec_over_D_wrong": 0.0925717575028123,
+ "S_minus_025O_over_D_wrong": {
+  "point": 0.04637544354700724,
+  "lo95": 0.01495325721914351,
+  "hi95": 0.08087502130560764
+ },
+ "S_minus_010O_over_D_wrong": {
+  "point": 0.06026120717242909,
+  "lo95": 0.033638057268113586,
+  "hi95": 0.0922987991503738
+ },
+ "bars": {
+  "B1": false,
+  "B2": true,
+  "B3": false,
+  "B4a": true,
+  "B4b": true
+ },
+ "MATERIAL_point_ge_10pct": false,
+ "reason": "B1(SI lo95>=0.05)=False B2(sham)=True | B3(SI>SR)=False B4a=True B4b=True | SI=0.066 [0.041,0.097]",
+ "label": "CH1w",
+ "model": "llama3.1:8b-instruct-q4_K_M",
+ "host": "127.0.0.1:11461",
+ "options": {
+  "temperature": 0,
+  "seed": 20261126,
+  "num_predict": 96,
+  "num_ctx": 4096
+ },
+ "meta": {
+  "pool_lost": 471,
+  "pool_notlost": 4151,
+  "n_lost": 150,
+  "n_notlost": 250,
+  "G_rate_all": 0.8234590065828845,
+  "doc_limit": 0
+ },
+ "meta_sha256": "4d389403020b8cb82860a74f21869522416b59eb59f4933fbafbacf63ded4599",
+ "reused_calls": 929,
+ "secs_this_invocation": 2622.5627760887146,
+ "calls_this_invocation": 426,
+ "accuracy_by_arm_lost": {
+  "D": 0.2,
+  "S": 0.4866666666666667,
+  "O": 0.26666666666666666,
+  "H": 0.20666666666666667
+ },
+ "accuracy_by_arm_notlost": {
+  "D": 0.612,
+  "S": 0.612,
+  "O": 0.644,
+  "H": 0.612
+ },
+ "acc_given_D_hit_notlost": 0.6875,
+ "empty_or_failed_by_arm": {
+  "D": 0,
+  "S": 0,
+  "O": 0,
+  "H": 0
+ }
+}

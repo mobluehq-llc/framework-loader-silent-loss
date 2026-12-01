@@ -1,0 +1,128 @@
+{
+ "table_scorable_questions_text_layer": 1444,
+ "per_loader": {
+  "gt_as_loader": {
+   "eligible_questions": 982,
+   "binding_lost_questions": 0,
+   "share_questions": 0.0,
+   "files_eligible": 195,
+   "files_binding_lost": 0,
+   "share_files": 0.0,
+   "cp95_files": [
+    0.0,
+    0.01873952083028601
+   ],
+   "bag_lost_questions_for_context": 0,
+   "unmeasured_questions": 0,
+   "added_loss_points_of_table_questions": 0.0
+  },
+  "pypdf": {
+   "eligible_questions": 811,
+   "binding_lost_questions": 70,
+   "share_questions": 0.08631319358816276,
+   "files_eligible": 169,
+   "files_binding_lost": 37,
+   "share_files": 0.21893491124260356,
+   "cp95_files": [
+    0.1590799594096362,
+    0.2889168861146917
+   ],
+   "bag_lost_questions_for_context": 244,
+   "unmeasured_questions": 7,
+   "added_loss_points_of_table_questions": 4.847645429362881
+  },
+  "pypdf2": {
+   "eligible_questions": 768,
+   "binding_lost_questions": 80,
+   "share_questions": 0.10416666666666667,
+   "files_eligible": 163,
+   "files_binding_lost": 39,
+   "share_files": 0.2392638036809816,
+   "cp95_files": [
+    0.17600826649984197,
+    0.31224961977393917
+   ],
+   "bag_lost_questions_for_context": 311,
+   "unmeasured_questions": 1,
+   "added_loss_points_of_table_questions": 5.54016620498615
+  },
+  "pdfminer_pages": {
+   "eligible_questions": 782,
+   "binding_lost_questions": 396,
+   "share_questions": 0.5063938618925832,
+   "files_eligible": 160,
+   "files_binding_lost": 115,
+   "share_files": 0.71875,
+   "cp95_files": [
+    0.6423252158996655,
+    0.7868788818784458
+   ],
+   "bag_lost_questions_for_context": 322,
+   "unmeasured_questions": 0,
+   "added_loss_points_of_table_questions": 27.42382271468144
+  },
+  "pdfminer_high": {
+   "eligible_questions": 807,
+   "binding_lost_questions": 403,
+   "share_questions": 0.4993804213135068,
+   "files_eligible": 170,
+   "files_binding_lost": 120,
+   "share_files": 0.7058823529411765,
+   "cp95_files": [
+    0.6312619434254538,
+    0.773166763430998
+   ],
+   "bag_lost_questions_for_context": 265,
+   "unmeasured_questions": 0,
+   "added_loss_points_of_table_questions": 27.90858725761773
+  },
+  "pdfplumber": {
+   "eligible_questions": 785,
+   "binding_lost_questions": 56,
+   "share_questions": 0.07133757961783439,
+   "files_eligible": 165,
+   "files_binding_lost": 30,
+   "share_files": 0.18181818181818182,
+   "cp95_files": [
+    0.12616211120550108,
+    0.249268981398868
+   ],
+   "bag_lost_questions_for_context": 276,
+   "unmeasured_questions": 0,
+   "added_loss_points_of_table_questions": 3.8781163434903045
+  },
+  "pypdfium2": {
+   "eligible_questions": 825,
+   "binding_lost_questions": 84,
+   "share_questions": 0.10181818181818182,
+   "files_eligible": 172,
+   "files_binding_lost": 41,
+   "share_files": 0.23837209302325582,
+   "cp95_files": [
+    0.17681543884972706,
+    0.30917295287613433
+   ],
+   "bag_lost_questions_for_context": 227,
+   "unmeasured_questions": 0,
+   "added_loss_points_of_table_questions": 5.8171745152354575
+  }
+ },
+ "questions_with_bindable_rows": 1018,
+ "questions_binding_unscorable_on_gt": 36,
+ "share_binding_unscorable": 0.03536345776031434,
+ "H0t": true,
+ "verdict": "MET",
+ "reason": "binding loss on bag-surviving table evidence in >= 5% of files (lower limit > 2%) for: pypdf,pypdf2,pdfminer_pages,pdfminer_high,pdfplumber,pypdfium2",
+ "loaders_meeting_bar": [
+  "pypdf",
+  "pypdf2",
+  "pdfminer_pages",
+  "pdfminer_high",
+  "pdfplumber",
+  "pypdfium2"
+ ],
+ "qa_sha256": "2446db28741fa9f392067ee7aae7f3b05e0d85c584069a50ddd5b1b5bc783f58",
+ "docs_run": 250,
+ "limit": 0,
+ "secs": 684.8286061286926
+}

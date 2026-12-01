@@ -1,0 +1,9 @@
+# Question-level files for Sec. V (release v1.2)
+- `manifest_main.jsonl` (6,684 rows): main run. `manifest_repeat.jsonl` (1,600 rows): repeat on a second machine.
+  Each row has the OHR-Bench question `id`, the arm (D baseline index, S restored evidence pages, O oracle chunk forced into the top five, H control pages), the sha256 of the prompt, and the model's short answer (llama3.1:8b-instruct-q4_K_M, temperature 0). Rows reusing an earlier arm's identical prompt carry `reused_from` instead of a response.
+- `question_outcomes_main.csv` (1,671 rows, 457 documents) and `question_outcomes_repeat.csv` (400 rows, 230 documents): per question, the stratum, weight, retrieval-hit and scorer-correct flags per arm, failure flags and class (`class_if_D_wrong`). They were derived from the manifests with the frozen scoring code. The derivation script is not shipped (it hard-codes private paths and needs prep files that do not ship); it documents provenance only.
+- To reproduce the headline share and interval without the model or the dataset: `python3 reproduce_sec5.py question_outcomes_main.csv` (prints 6.73%, 4.91-8.84%) and `... question_outcomes_repeat.csv`.
+
+No OHR-Bench question text, gold answer or document text is included. Scoring the manifests from scratch needs OHR-Bench (Hugging Face `opendatalab/OHR-Bench`, CC BY 4.0; `data/qas_v2.json` from the GitHub repository `opendatalab/OHR-Bench`, commit 1f421eb, sha256 2446db28741fa9f392067ee7aae7f3b05e0d85c584069a50ddd5b1b5bc783f58), which is not redistributed here, plus `ch1s.py`.
+
+Attribution: Zhang et al., "OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation", ICCV 2025, arXiv:2412.02592 (OHR-Bench, CC BY 4.0). The rows hold our own outputs plus question identifiers that reference that dataset.

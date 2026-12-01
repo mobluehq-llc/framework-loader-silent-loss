@@ -1,0 +1,2 @@
+VERDICT=MET
+REASON=binding loss on bag-surviving table evidence in >= 5% of files (lower limit > 2%) for: pypdf,pypdf2,pdfminer_pages,pdfminer_high,pdfplumber,pypdfium2

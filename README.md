@@ -1,10 +1,11 @@
 # Default document loaders: code and fixtures bundle
 
 Accompanies the preprint "Default document loaders in AI frameworks can lose content without an error: a short measurement note"
-(Adam Faust, MOBLUEHQ, Inc.). Version 1.1 (note v18). DOI of v1.0: [10.5281/zenodo.24522148](https://doi.org/10.5281/zenodo.24522148); the DOI of v1.1 is on the Zenodo record and the GitHub release. Verify: `make verify` (or `python3 -I verify.py`) regenerates every number and table from the stored results and checks them against `paper_source/`.
+(Adam Faust, MOBLUEHQ, Inc.). Version 1.2. DOI of v1.0: [10.5281/zenodo.24522148](https://doi.org/10.5281/zenodo.24522148); DOI of v1.2: assigned at upload. Verify: `make verify` (or `python3 -I verify.py`) regenerates every number and table from the stored results and checks them against `paper_source/`.
 
 ## Layout
-- `paper_source/` LaTeX source of the note (v17 text; v18 differs only in the availability statement) with the generated tables; `verify.py` compares the regenerated tables to these.
+- `paper_source/` LaTeX source of the note (v1.2) with the generated tables; `verify.py` compares the regenerated tables to these. `numbers_followup.tex` (Sec. V numbers) is copied by hand from `followup_ohrbench/` results and is not regenerated. `main.pdf` is the built note.
+- `followup_ohrbench/` Sec. V (added in v1.2): plans, frozen runners, summaries, per-question outcomes and a script that reproduces the headline share and interval. See its README.
 - `stage2/gen2.py` fixture generator: `python stage2/gen2.py --seed N --out DIR` (one file per class, ground truth in `<file>.json`). Seeds 20261401-20261420 were used for the framework rows; the same seed reproduces the same words (checked for P04, D04, T03, H04 of seed 20261401, and T03 byte for byte). `gen_fixtures.py` is an earlier generator (different class file names).
 - `fixtures_sample_seed_20261401/` one complete seed of constructed files with manifests (its P04 file is the withdrawn defective one); `fixtures_p4fix_sample/` the corrected P04 file for the same seed.
 - `stage3/` the harness: `loaders3.py`, `run3.py` (metric: token multiset recall per kind), `conserve2.py`, `fw_run.py` (LangChain, LlamaIndex, Docling defaults), `fw2_run.py` (Haystack, Unstructured, MarkItDown defaults), `fw_real.py` (real files), and the post-hoc checks `p4_clip_check.py`, `docling_md_check.py`, `status_checks.py`. `stage2/run2.py` runs the library calls.
@@ -26,3 +27,8 @@ Constructed files, pinned versions, default arguments only. The first P4 (rotate
 ## Changes in v1.1
 - `paper_source/` brought to note v17 (no number or table changed; `verify.py` passes).
 - Added the two-reader-alone check on the both-miss PDFs (`stage3/two_reader_only_bm.py`, `results/two_reader_only_bm.*`), the Unstructured filename-only rerun (`stage3/fw2_run_unfilename.py`, `stage3/cmp_un_calls.py`, `results/unstructured_*`), and the rotated-page failure-mode check (`stage3/rot_mode_check.py`, `results/rot_mode_check.*`).
+
+## Changes in v1.2
+- Added Sec. V of the note (follow-up on a public PDF question set, OHR-Bench) and `followup_ohrbench/`. Sec. V is separate from the framework-default tests and does not change any earlier number.
+- `paper_source/` brought to note v1.2; the main table lists the D4 row's loader name (`paper_note/make_numbers.py` updated to match; `verify.py` passes).
+- Attribution: OHR-Bench, Zhang et al., ICCV 2025 (arXiv:2412.02592), CC BY 4.0. The dataset is not redistributed.
