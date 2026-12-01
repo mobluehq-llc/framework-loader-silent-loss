@@ -1,7 +1,7 @@
 # Default document loaders: code and fixtures bundle
 
 Accompanies the preprint "Default document loaders in AI frameworks can lose content without an error: a short measurement note"
-(Adam Faust, MOBLUEHQ, Inc.). Version 1.2. DOI of v1.0: [10.5281/zenodo.24522148](https://doi.org/10.5281/zenodo.24522148); DOI of v1.2: assigned at upload. Verify: `make verify` (or `python3 -I verify.py`) regenerates every number and table from the stored results and checks them against `paper_source/`.
+(Adam Faust, MOBLUEHQ, Inc.). Version 1.2. DOI of v1.0: [10.5281/zenodo.24522148](https://doi.org/10.5281/zenodo.24522148); DOI of v1.2: [10.5281/zenodo.24706003](https://doi.org/10.5281/zenodo.24706003). Verify: `make verify` (or `python3 -I verify.py`) regenerates every number and table from the stored results and checks them against `paper_source/`.
 
 ## Layout
 - `paper_source/` LaTeX source of the note (v1.2) with the generated tables; `verify.py` compares the regenerated tables to these. `numbers_followup.tex` (Sec. V numbers) is copied by hand from `followup_ohrbench/` results and is not regenerated. `main.pdf` is the built note.
